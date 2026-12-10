@@ -1,0 +1,31 @@
+:blood_sacrifice:
+	:name:
+		Blood Sacrifice
+
+	:description:
+		Sacrifice 3HP for x1.5 Attack and Defense.
+
+	:label:
+		Sacrifice Blood
+		
+	:max_charge:
+		2
+
+	:charge_category:
+		auto
+		
+:body_sacrifice:
+	:name:
+		Body Sacrifice
+
+	:description:
+		Sacrifice 2HP for x1.5 Attack and Defense.
+
+	:label:
+		Sacrifice Blood
+		
+	:max_charge:
+		4
+
+	:charge_category:
+		auto

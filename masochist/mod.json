@@ -1,0 +1,9 @@
+{
+	"id": "masochist",
+	"packs":[
+		{
+			"path":"masochist.pck",
+			"override":true
+		}
+	]
+}
