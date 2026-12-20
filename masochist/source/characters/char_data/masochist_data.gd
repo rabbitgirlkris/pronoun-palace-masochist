@@ -28,4 +28,4 @@ func get_character_select_spell() -> String:
 	return "masochist:blood_sacrifice"
 
 #func get_nobody_string_group() -> String:
-#	return "nobody/%s" % Automaton.STRINGS.CHARACTER_ID
+#	return "nobody/%s" % "masochist:masochist"

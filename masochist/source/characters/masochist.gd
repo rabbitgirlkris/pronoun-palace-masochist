@@ -5,7 +5,6 @@ func _init():
 	health = 15
 	id = "masochist:masochist"
 	starting_spells = ["masochist:blood_sacrifice"]
-	print(Globals.CRIT_CHANCE[CHARACTERS.LEXICOGRAPHER])
 
 
 func get_gender():

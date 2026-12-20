@@ -1,0 +1,379 @@
+:p:
+	{"." not control}{"$" if control}
+
+# Censor Start
+:c_st:
+	{"[color=#00000044][shake rate=10.0 level=2]" not trans}
+
+# Censor End
+:c_en:
+	{"[/shake][/color]" not trans}
+
+:c_I:
+	{:c_st:}I{:c_en:}
+
+:c_Im:
+	{:c_st:}I’m{:c_en:}
+
+:c_Ill:
+	{:c_st:}I’ll{:c_en:}
+
+:c_me:
+	{:c_st:}me{:c_en:}
+
+:c_my:
+	{:c_st:}my{:c_en:}
+
+:c_My:
+	{:c_st:}My{:c_en:}
+
+:c_You:
+	{:c_st:}You{:c_en:}
+
+:c_you:
+	{:c_st:}you{:c_en:}
+
+:c_your:
+	{:c_st:}your{:c_en:}
+
+:c_youre:
+	{:c_st:}you’re{:c_en:}
+
+:c_Youre:
+	{:c_st:}You’re{:c_en:}
+
+:c_youve:
+	{:c_st:}you’ve{:c_en:}
+	
+:c_yourself:
+	{:c_st:}yourself{:c_en:}
+
+:c_s:
+	{:c_st:}’s{:c_en:}
+	
+	
+:masochist:
+	:intro:
+		:flags:
+			pre_trans priority first_encounter
+
+		::
+			...
+			:flags:
+				character
+
+		::
+			...Can I help {:c_you:}?
+			:flags:
+				nobody
+
+		::
+			Oh... s-sorry.
+			Is this the Bureau of Pronouns?
+			{:c_I:} need help.. um... the Party...
+			:flags:
+				character
+
+		::
+			{:c_Youre:} slurring {:c_your:} words.
+			Do {:c_you:} really need something?
+			Don't waste my time.
+			:flags:
+				nobody
+
+		::
+			R-right, sorry...
+			Um.. {:c_I:} wanted to ask if...
+			{:c_I:} could have {:c_my:} pronouns back?
+			:flags:
+				character
+
+		::
+			I took a look at what they "took" from {:c_you:}.
+			:flags:
+				nobody
+				
+		::
+			We can't help {:c_you:} hurt {:c_yourself:}.
+			Surely {:c_you:} understand.
+			Right, Ms. Cordero?
+			:flags:
+				nobody
+
+	:red:
+		:flags:
+			difficulty_9 priority story
+
+		::
+			I’ve figured it out.
+
+			:flags:
+				character
+
+		::
+			The Party isn’t untouchable.
+			The system only works so long
+			as there’s people to uphold it.
+
+			:flags:
+				character
+
+		::
+			If we could only work
+			together, there’s still hope
+			for a better tomorrow!
+
+			:flags:
+				character
+
+		::
+			Wryn,
+
+		::
+			There is no tomorrow.
+
+			:flags:
+				nobody
+
+	:hazel:
+		:flags:
+			difficulty_10 priority story non_canon
+
+		::
+			If you could say anything,
+			knowing it would be struck
+			from the record...
+
+			:flags:
+				character
+
+		::
+			What would you say?
+
+			:flags:
+				character
+
+		::
+			I would...
+
+		::
+			[font_size=12]...[/font_size]
+
+			:flags:
+				nobody
+
+		::
+			I mean, just for a moment...
+
+			:flags:
+				nobody
+
+		::
+			If {:c_you:} did... retransition again.
+
+			:flags:
+				nobody pre_trans
+
+		::
+			Could {:c_you:} h{"old me?" not control}
+
+			:flags:
+				nobody cutoff
+
+		::
+			No.
+
+			:flags:
+				nobody
+
+		::
+			I wouldn’t say anything.
+
+			:flags:
+				nobody
+
+	:fantasy:
+		:flags:
+			pre_trans
+
+		::
+			Why do {:c_you:} want to
+			do this to {:c_yourself:}?
+			:flags:
+				nobody
+
+		::
+			Um.. It feels.. freeing.. haha.,
+			:flags:
+				character
+				
+		::
+			I'm not here to entertain
+			{:c_your:} fantasies.
+
+	:tech:
+		:flags:
+			pre_trans
+
+		::
+			The Party's regeneration tech
+			is expensive.
+
+		::
+			You should be grateful we helped
+			{:c_you:} after what {:c_you:} did to {:c_your:} body.
+			
+			:flags:
+				nobody
+
+		::
+			{:c_I:} won't thank you for
+			trapping {:c_me:} again.
+
+	:razors:
+		:flags:
+			post_trans
+
+		::
+			Can you believe
+			the razor shortage?
+
+			:flags:
+				character
+
+		::
+			Demand is high.
+			The Party is producing a
+			record number of razors.
+
+		::
+			[font_size=20]...[/font_size]
+
+			:flags:
+				nobody
+
+		::
+			It is pretty annoying.
+
+			:flags:
+				nobody
+
+		::
+			And yet the funny thing is
+
+			:flags:
+				cutoff
+
+		::
+			I believe we’ve both
+			said enough for tonight.
+
+	:renewal:
+		:flags:
+			post_trans priority
+
+		::
+			Mrs. Nguyen, surely you know I
+			can’t approve the renewal for
+			your pronouns.
+
+		::
+			It would be both of our asses.
+
+			:flags:
+				nobody
+
+		::
+			How is it any different from
+			what you’re doing?
+
+		::
+			Wouldn’t it be safer to
+			have each other’s backs?
+
+			:flags:
+				character
+
+		::
+			Why don’t you just take a walk
+			down to the Bureau of Love and
+			leave me out of it?
+
+	:mishear:
+		:flags:
+			post_trans
+
+		::
+			Don’t you ever wonder what
+			exactly it is you do here?
+
+			:flags:
+				character
+
+		::
+			Where those forms come from?
+			And for what purpose?
+
+			:flags:
+				character
+
+		::
+			I’m sorry, I must
+			have misheard you.
+
+		::
+			Could you repeat that?
+
+			:flags:
+				nobody
+
+	:updog:
+		:flags:
+			always_priority fake
+
+		::
+			I just found out about updog.
+
+			:flags:
+				character
+
+		::
+			What?
+
+		::
+			What’s that?
+
+			:flags:
+				nobody
+
+		::
+			What?
+
+		::
+			What’s updog?
+
+		::
+			I just found out about it.
+
+	:ex_letter:
+		:flags:
+			special
+
+		::
+			By the way, I found
+			a letter earlier.
+
+			:flags:
+				character
+
+		::
+			I think it was meant for you?
+
+			:flags:
+				character
+
+		::
+			Oh, you can just toss that out.
+
+			:flags:
+				nobody

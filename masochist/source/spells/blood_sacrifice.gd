@@ -10,8 +10,6 @@ var is_enhancing_word: = false
 func _ready() -> void :
 	word_builder.post_tile_stats.connect(_on_word_builder_post_tile_stats)
 	word_builder.submitted_word.connect(_on_submit_word)
-	print("it should fucking print")
-	print(CharacterRegistry.get_data("lexicographer").get_character_select_spell())
 
 
 func _use():
@@ -22,7 +20,6 @@ func _use():
 	
 	AudioManager.play_sound(Sounds.SPELLS.SLICE)
 	Game.screenshake(4, 0.32)
-	print(hurtamount)
 	Game.player.hurt(hurtamount, Globals.DamageType.DIRECT, true)
 	
 	_post_use()
@@ -30,7 +27,6 @@ func _use():
 	
 func _on_word_builder_post_tile_stats(_words):
 	if is_enhancing_word:
-		print(word_builder.damage_multiplier)
 		word_builder.damage_multiplier += critamount
 		word_builder.defense_multiplier += critamount
 		
