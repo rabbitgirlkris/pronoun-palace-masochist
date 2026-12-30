@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cfhw248llb7e8"]
+
+[ext_resource type="Script" uid="uid://bx1jis2j78g5n" path="res://mods/masochist/mod_packer.gd" id="1_hjja0"]
+
+[node name="ModPacker" type="Node2D" unique_id=1010619767]
+script = ExtResource("1_hjja0")
+mod_id = "masochist"
+metadata/_custom_type_script = "uid://bs1824j86e727"

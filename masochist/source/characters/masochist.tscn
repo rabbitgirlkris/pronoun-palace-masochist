@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cjx7wdhoordyc"]
+
+[ext_resource type="PackedScene" uid="uid://b6aro6o71syk6" path="res://source/battle_unit/character.tscn" id="1_ae7mu"]
+[ext_resource type="Script" uid="uid://fnj18e6hgxpf" path="res://mods/masochist/source/characters/masochist.gd" id="2_2bost"]
+[ext_resource type="PackedScene" uid="uid://btertxrokb47d" path="res://mods/masochist/source/characters/sprites/masochist_sprite.tscn" id="3_2bost"]
+
+[node name="Masochist" unique_id=1323471908 instance=ExtResource("1_ae7mu")]
+script = ExtResource("2_2bost")
+
+[node name="Sprite" parent="." index="0" unique_id=844123301 instance=ExtResource("3_2bost")]

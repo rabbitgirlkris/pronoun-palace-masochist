@@ -1,0 +1,38 @@
+:masochist: {inherits :character/default:}
+	:title:
+		Masochist
+
+	:name:
+		{"Camila Cordero" not trans}{"N/A" if trans}
+
+	:description:
+		A {"woman who wants to rid
+		herself of personhood." not trans}{"former person.
+		Devoted to serving its body to others." if trans}
+
+	:spell_description:
+		Sacrifice HP for x1.5 Damage and Defense.
+
+	:info_title:
+		Info
+
+	:info:
+		Less health. Candy instead of Crits.
+
+	:sex:
+		{"F" not trans}{"null" if trans}
+
+	:pronouns:
+		it/its
+
+	:height:
+		???
+
+	:weight:
+		???
+
+	:occupation:
+		???
+
+	:credit:
+		Ash “Cometz” W.

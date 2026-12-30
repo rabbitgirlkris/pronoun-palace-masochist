@@ -1,0 +1,9 @@
+{
+	"id": "masochist",
+	"packs":[
+		{
+			"path":"mod.pck",
+			"override":true
+		}
+	]
+}

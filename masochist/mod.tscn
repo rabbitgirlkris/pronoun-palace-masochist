@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dhkgkhn38yh47"]
+
+[ext_resource type="Script" uid="uid://b3yu78fn3ndm2" path="res://mods/masochist/mod.gd" id="1_4x3m1"]
+
+[node name="Mod" type="Node" unique_id=1253867486]
+script = ExtResource("1_4x3m1")
