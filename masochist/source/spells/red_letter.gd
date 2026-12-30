@@ -1,4 +1,5 @@
-extends Spell
+extends Spell#taking red letter script and altering it to
+#only upgrade masochists spell and not give any achievements or anything
 
 
 const SPELL_UPGRADES = {

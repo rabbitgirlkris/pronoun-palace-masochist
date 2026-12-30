@@ -3,14 +3,7 @@ var used = false
 var critamount = 0
 var hurtamount = 3
 
-#static func _instantiate_spell(_id: String) -> Spell:
-#	"masochist:blood_sacrifice".spell_data.character_specific = true
-#	return
-
-func set_status_tooltips():
-	status_tooltips = [TileStatus.CRIT]
-
-var is_enhancing_word: = false
+var is_multiplying: = false#copied from panic button and refactored almost completely
 
 func _ready() -> void :
 	spell_data.character_specific = true
@@ -19,7 +12,7 @@ func _ready() -> void :
 
 
 func _use():
-	is_enhancing_word = true
+	is_multiplying = true
 	critamount += 0.5
 	word_builder.update()
 
@@ -32,12 +25,12 @@ func _use():
 	
 	
 func _on_word_builder_post_tile_stats(_words):
-	if is_enhancing_word:
+	if is_multiplying:
 		word_builder.damage_multiplier += critamount
 		word_builder.defense_multiplier += critamount
 		
 func _on_submit_word(_words, _damage, _do_end_turn):
 	await Game.timeout(0.5)
-	is_enhancing_word = false
+	is_multiplying = false
 	critamount = 0
 	

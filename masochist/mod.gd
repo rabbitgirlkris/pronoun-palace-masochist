@@ -4,7 +4,7 @@ class_name MasochistMod #thank you nimtie for this idea :>
 const modid="masochist"
 const prefix=modid+":"
 
-const SPELLS={
+const SPELLS={#from xanderath's steam guide
 	BLOOD_SACRIFICE=prefix+"blood_sacrifice",
 	BODY=prefix+"body_sacrifice",
 	RED_LETTER=prefix+"red_letter"
@@ -29,6 +29,7 @@ func register_callbacks(helper: CallbackHelper) -> void:
 func register_spells():
 	SpellRegistry.register(self,SPELLS.values())
 #	SpellRegistry.add_spells_to_categories(SPELL_CATEGORIES)
+#im only adding character spells, so this variable isn't necessary
 
 func _register_characters():
 	CharacterRegistry.register(

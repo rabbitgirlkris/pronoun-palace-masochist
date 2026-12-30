@@ -5,5 +5,7 @@
 			"path":"mod.pck",
 			"override":true
 		}
-	]
+	],
+	"author":"rabbitgirlkris",
+	"version":"0.7"
 }
